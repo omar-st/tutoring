@@ -72,6 +72,58 @@ header {padding-top: 3%; width: 45%; border-radius : 30px;
     box-shadow : 0px 3px 0px -1px #c02;
 }
 
+.auth {
+    display: grid !important;
+     grid-template-columns: 1fr !important;; 
+    width: 300px;
+    margin: 60px auto;
+    padding: 20px;
+    border: 2px solid #812;
+    border-radius: 5px;
+    background-color: #fff;
+}
+.auth input {
+    display: grid !important;
+    grid-template-columns: 1fr !important;;
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+.auth button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background: #0f0;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.auth button:hover {
+    opacity: 0.9;
+}
+.auth label {
+    display: grid !important;
+    grid-template-columns: 1fr !important;;
+}
+.error {
+    display: block;
+    color: #f00;
+    font-size: 0.9em;}
+.success {
+    display: block;
+    color: #0f0;
+    font-size: 0.9em;}
+.link {
+    display: block;
+    margin-top: 15px;
+    font-size: 0.9em;
+    text-align: center;
+}
+
+
 article {
     margin : auto;
     padding : 2%;
@@ -92,7 +144,7 @@ article {
 }
 
 .sidebar img {
-  height: 220px;
+  height: 300px;
   width: auto;
   display: block;
   border-radius : 10px;
@@ -172,7 +224,7 @@ nav ul li a {
 
 footer {
     border : 3px solid #812;
-    background-color: #f47;
+    background-color: #b4f;
     text-align : center;
     padding : 8px;
 } footer:hover {
