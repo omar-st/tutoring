@@ -4,7 +4,7 @@ body {
     padding : 5px 15px;
     width: 85%; 
     box-shadow : 0 0 10px 3px #812;
-    background-color: #fab; 
+    background-color: #cbf; 
     font-family: 'Bellota', sans-serif;
     color : #000
 }
@@ -43,7 +43,7 @@ footer h3 {margin-top : 0px;}
         position: fixed;
     }
     ul.candy {
-        width : 80%; }
+        width : 50%; }
 }
 
 ul.candy {
@@ -53,15 +53,16 @@ ul.candy:hover {
   box-shadow : 6px 0px 8px -4px #ff0;}
 ul.candy li {
     padding-left : 0.5%;
-    border-radius : 4px; }
+    border-radius : 4px;
+    font-size : 1.5em; }
 ul.candy li:hover {
     transform: scale(1.03); }
 ul.candy li:nth-child(odd) {
-  background-color: #f67;
+  background-color: #69c;
   font-style: oblique;
 }
 ul.candy li:nth-child(even) {
-  background-color: #f89; }
+  background-color: #9bc; }
 ul.candy li a {
     color: #030
 }   
@@ -102,8 +103,8 @@ article {
 table {
   margin: 0 auto;
   table-layout: fixed;
-  width: 80vw;
-  height: 100vh;
+  width: 100%;
+  height: auto;
   border-collapse: collapse;
   box-shadow : 0 0 10px 1px #a00;
 }
@@ -137,10 +138,10 @@ nav {
     left: 0;
     right: 0;
     margin: 0 auto;
-    width: 84%;
+    width: 40em;
     height: 6%;
     line-height: 1.3em;
-    background: #f45;
+    background: #66b;
     border: 1px solid;
 } 
 
@@ -154,7 +155,7 @@ td ul li {display: inline-block;}
 
 nav ul li {
     display: inline-block;
-    background : #f89;  
+    background : #7ac;  
     margin : 1px 3px;
     padding : 3px 4px;
     box-shadow : 0 0 4px 0.5px #812;
@@ -164,10 +165,9 @@ nav ul li:hover {
 } 
 
 nav ul li a {
-    color: #062;
+    color: #812;
     display : inline-block;
     font-size : 20px;
-    font-family: 'Emilys Candy', serif;
 }
 
 footer {
