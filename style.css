@@ -267,7 +267,7 @@ footer div {
 }
 
 .photo-item img {
-  height: 100%;
+  height: 300px;
   width: auto;
   object-fit: cover;}
 
