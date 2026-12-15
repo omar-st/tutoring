@@ -41,6 +41,7 @@ footer h3 {margin-top : 0px;}
         align-items: flex-start; }
     nav {
         position: fixed;
+        width: 100%;
     }
     ul.candy {
         width : 50%; }
