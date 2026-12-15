@@ -37,7 +37,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <style> 
     @import url('https://fonts.googleapis.com/css2?family=Bellota:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Emilys+Candy&display=swap');
     </style>
-</head>
+</head> 
 
 <body>
     <nav>
@@ -47,7 +47,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <li><a href="subjects.html" title="📝">Subject Areas</a></li>
             <li><a href="history.html" title="📝">History</a></li>
             <li><a href="gallery.html" title="📝">Photo Gallery</a></li>
-            <li><a href="login.html" title="📝">Sign Up</a></li>
+            <li><a href="register.php" title="📝">Sign Up</a></li>
         </ul>
     </nav>
     <header>
@@ -72,6 +72,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </form>
     </article>
 </main>
-
+    <footer id="foot">
+        <h3><a href="https://mit-license.org/" target="_blank" title="MIT Open Source" style="text-decoration: none; color: inherit;">
+            &emsp;&copy;</a>&emsp; Rising Star ✩ Tutoring Service</h3>
+        <div>
+            <span><a href="https://github.com/omar-st/" title="Portfolio">Digital Portfolio 🌍</a></span>
+            <span id="address"><i>Marrast Hill</i>,&emsp; Tempe,&emsp; St George's,&emsp; <b class="emily">Grenada</b></span>
+            <span class="emily"><b>1 (473) 407-6121</b></span>
+        </div>
+    </footer>  
 </body>
 </html>
