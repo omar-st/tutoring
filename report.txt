@@ -1,0 +1,31 @@
+Introduction and project objectives
+
+The website for the Rising Star Tutoring Service was created using HTML, CSS, JavaScript, and PHP. The website was independently designed, developed, and deployed. The website is fully responsive, appearing differently to desktop and mobile users. It makes use of both front-end and backend technologies, with well developed styles and interactive elements, as well as a functioning database and login system. The objective was to demonstrate modern web design and development skills. This project seeks to cover the full range of design skills.
+
+Description of the business or organization
+
+Rising Star Tutoring Service is a tutoring and extra education service. It tutors students preparing for CSEC and CPEA exams, as well as students who are simply worried about falling behind. The website advertises and explains the tutoring service. The business exists, in less formal terms, as along side my day job teaching at Beacon High School, I also do extra classes and tutoring, with help from my church. The pictures on the website show many instances of these classes, which are usually focused on English and Math.
+
+Technologies used (including CMS, frameworks, and plugins)
+
+The website for the Rising Star Tutoring Service was created using HTML, CSS, JavaScript, and PHP. The website was independently designed, developed, and deployed. No templates or content management system was used in it's development. WordPress sites were viewed as inspiration, but no code was taken from WordPress, other CMS programs, or AI. The earlier phases of the code were developed throughout the terms in personal projects and assignments before being synthesized in this project.
+
+The website is fully responsive, appearing differently to desktop and mobile users. The JavaScript-enabled photo gallery allows both click functionality and drag functionality. It makes use of both front-end and backend technologies, with well developed styles and interactive elements, as well as a functioning database and login system. The backend uses a PostgreSQL database running on an Apache server on Render.com. The site, with active backend, is hosted at https://rising-star-zkn9.onrender.com/
+
+Design and implementation process
+
+The design elements of the website were developed over the course of the entire semester, as they were used to implement personal projects. In this way, the HTML and CSS were built in earlier GitHub Pages websites. The JavaScript and PHP were first developed in classroom work, as we were taught PHP login systems and JavaScript event handling. The different skills developed were brought together and synthesized to produce the business site of Rising Star Tutoring Service. The long commit history of the project is shown on GitHub through version control.
+
+Database design or CMS structure
+
+The initial implementation of the database used XAMPP to set up an Apache server and MySQL database on my local machine for testing. PHP was written to connect the login and signup pages to the database, which was used to create and validate user accounts. As the project was brought online, and Render was used for webhosting and backend, it became obvious I had to migrate from XAMPP. By following online tutorials via Reddit, I was able to get the whole database working on Render using PostgreSQL instead of MySQL, editing my Dockerfile, and making sure my PHP code only used cross platform PDO data objects. CMS was not used, though the visual appearance and layout of WordPress sites was used as inspiration.
+
+Testing and deployment details (including hosted URL)
+
+The website is accessible through both desktop and mobile, and has functioning HTML, CSS, JavaScript, PHP, and backend database. The code is hosted on GitHub at https://github.com/omar-st/tutoring and is also accessible on GitHub Pages. However, in order to have the full experience, including functional PHP and database, it must be viewed on the web host Render. There it is available at https://rising-star-zkn9.onrender.com/.
+
+Reflection and conclusion
+
+This project was very inspiring for me, as I was proud to put together a public business website for work the I do on the side and do not typically advertise. There are benefits to putting yourself out there, for which I am grateful. There were challenges in the process, such as accessing a computer to work on at times. As can be seen, most of the code was written in two phases, and the code was finished weeks before other project writing. 
+
+I will always retain the skills involved here and the love of creating a website as an artwork. Before taking this course, I loved Python but hated front end. This course has entirely changed my opinion on front end and I would be happy to work in web design in the future.
